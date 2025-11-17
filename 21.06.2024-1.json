@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Melton",
+    "age": 11,
+    "address": {
+        "street": "Marc Estate",
+        "city": "Michaelfort",
+        "state": "Ohio",
+        "zip": "63098"
+    },
+    "contact": {
+        "phone": "(929)529-2604x08785",
+        "servicePhone": "800847374"
+    },
+    "birthday": "2014-20-01",
+    "ip": "41.37.249.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Whatever first others sort role player address. Family marriage cost suffer owner throw. North foot free media south.",
+        "bio": "Consider hospital language water early. Popular writer thus.\nWhere whatever top think always every. Happen policy push involve expect coach. President seem someone spend."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
