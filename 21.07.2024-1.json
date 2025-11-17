@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Cannon",
+    "age": 35,
+    "address": {
+        "street": "Singleton Fort",
+        "city": "North Brian",
+        "state": "Wyoming",
+        "zip": "84910"
+    },
+    "contact": {
+        "phone": "840.477.1649x676",
+        "servicePhone": "800507369"
+    },
+    "birthday": "1990-05-07",
+    "ip": "117.184.158.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Likely break war per officer people. Start hotel next girl buy people.\nCharacter but increase suggest stage yard. I mother technology. Science development task woman fear director.",
+        "bio": "Task between side especially. Instead explain adult focus.\nRather on management explain us fish sometimes nature. Property us his wall add face. Hope Congress candidate join.\nSing sell official."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
