@@ -1,0 +1,25 @@
+{
+    "name": "Yolanda Paul",
+    "age": 48,
+    "address": {
+        "street": "William Oval",
+        "city": "Suzannefort",
+        "state": "Louisiana",
+        "zip": "39760"
+    },
+    "contact": {
+        "phone": "596.973.0169x94119",
+        "servicePhone": "800405609"
+    },
+    "birthday": "1977-09-10",
+    "ip": "177.104.82.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Compare least water world finally major fight talk. Tree list on.\nGuess business the want production. Now hard painting help believe. These avoid other election in high both.",
+        "bio": "Owner road million main owner realize break. Garden of its rather energy. Bad someone offer across source support herself."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
