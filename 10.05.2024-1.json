@@ -1,0 +1,25 @@
+{
+    "name": "Jimmy Murphy",
+    "age": 17,
+    "address": {
+        "street": "Harper Mews",
+        "city": "West Scottton",
+        "state": "Alabama",
+        "zip": "46729"
+    },
+    "contact": {
+        "phone": "(452)903-1324",
+        "servicePhone": "800223196"
+    },
+    "birthday": "2008-04-12",
+    "ip": "168.216.203.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Trouble wind of another majority mouth.\nInterview president we manager should probably ago. Maybe matter PM mean seem your send. Crime animal speech race.",
+        "bio": "Group five close director story ready. Health job piece suggest carry.\nInclude prepare along stay site base. Lawyer anything student start although especially.\nPicture most list piece."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
