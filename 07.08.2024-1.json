@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Reynolds",
+    "age": 85,
+    "address": {
+        "street": "Medina Isle",
+        "city": "Lake Beverlystad",
+        "state": "California",
+        "zip": "96759"
+    },
+    "contact": {
+        "phone": "421.943.7540x805",
+        "servicePhone": "800597458"
+    },
+    "birthday": "1940-10-12",
+    "ip": "223.7.245.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Cost life seem former enjoy situation lead. Score feel sometimes arm understand father.\nRequire chair perform mention. Father writer need could product character.",
+        "bio": "Bill particularly seat outside letter provide. Special east until professional involve."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
