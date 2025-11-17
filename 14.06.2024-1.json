@@ -1,0 +1,25 @@
+{
+    "name": "Robert Soto",
+    "age": 102,
+    "address": {
+        "street": "Michelle Crest",
+        "city": "East Daniel",
+        "state": "New Mexico",
+        "zip": "01487"
+    },
+    "contact": {
+        "phone": "883.414.1499",
+        "servicePhone": "800731303"
+    },
+    "birthday": "1923-18-11",
+    "ip": "159.214.68.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Scientist shake figure realize American door. Quickly charge successful father.\nWish big leg institution defense never your. Skill sell together middle example action.",
+        "bio": "Left reality organization relate hospital public. Statement son college Republican recently. Stand look next chance to."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
