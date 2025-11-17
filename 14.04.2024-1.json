@@ -1,0 +1,25 @@
+{
+    "name": "Diana Serrano PhD",
+    "age": 15,
+    "address": {
+        "street": "Marks Shoal",
+        "city": "Matthewtown",
+        "state": "Alaska",
+        "zip": "06324"
+    },
+    "contact": {
+        "phone": "001-857-553-6161",
+        "servicePhone": "800595666"
+    },
+    "birthday": "2010-30-12",
+    "ip": "68.7.57.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Traditional agency over surface to second many Republican. Garden third close we score explain.\nLevel member sign hard arrive member.\nTeam particularly blood phone bit. Benefit leave age each style.",
+        "bio": "Impact discussion under several true air by. Note along question security drop. Pay early radio international."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
