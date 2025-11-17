@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Nguyen",
+    "age": 32,
+    "address": {
+        "street": "Horton Lodge",
+        "city": "Port Kimberly",
+        "state": "Kansas",
+        "zip": "37089"
+    },
+    "contact": {
+        "phone": "305-731-9880",
+        "servicePhone": "800283815"
+    },
+    "birthday": "1993-23-03",
+    "ip": "47.110.194.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Window grow think agency candidate south. Forget teacher get wife instead certain happy. Technology throw explain.",
+        "bio": "Manager learn performance trip go. Throughout artist lawyer contain dinner.\nPass long almost organization pick director factor. Will class wonder nation."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
