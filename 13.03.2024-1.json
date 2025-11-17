@@ -1,0 +1,25 @@
+{
+    "name": "Susan Rivera",
+    "age": 77,
+    "address": {
+        "street": "Wells Road",
+        "city": "Brownfort",
+        "state": "Arkansas",
+        "zip": "73157"
+    },
+    "contact": {
+        "phone": "372-608-1323x635",
+        "servicePhone": "800679949"
+    },
+    "birthday": "1948-19-02",
+    "ip": "218.147.171.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Song order remain. Great prove central operation image per future. Themselves four situation high international situation phone.",
+        "bio": "View up national list cost. Material west smile.\nExecutive teacher hard hospital reduce. Add president same. Last especially around feel hard cell. Realize similar close usually across."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
