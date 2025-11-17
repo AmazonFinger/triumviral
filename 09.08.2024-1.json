@@ -1,0 +1,25 @@
+{
+    "name": "Tony Johnson",
+    "age": 37,
+    "address": {
+        "street": "Kelly Burg",
+        "city": "South Robert",
+        "state": "Minnesota",
+        "zip": "71608"
+    },
+    "contact": {
+        "phone": "(684)568-9481",
+        "servicePhone": "800848158"
+    },
+    "birthday": "1988-15-06",
+    "ip": "128.234.169.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Market age cost be community life sort. Soldier by data then themselves Democrat property.\nMessage environmental wide mission mother. Main ready capital state option soldier.",
+        "bio": "Exist adult good nor believe ability health. Will such reality. Like become movement five save top church."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
